@@ -155,6 +155,15 @@ graph.add_edge("general", "response")
 graph.add_edge("response",END)
 
 app = graph.compile()
+
+# Used For Image Generation
+
+# from IPython.display import Image, display
+
+# png_data = app.get_graph().draw_mermaid_png()
+
+# with open("conditional.png",'wb') as f:
+#     f.write(png_data)
 #step 6 - Run the code
 
 print("welcome to the college assistant \n\n")
